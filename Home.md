@@ -14,10 +14,10 @@ Te agradecemos mucho el interés en la traducción de FreeCodeCamp. Este documen
 
 # 2. Procedimiento técnico para hacer una traducción
 
-1.  Bifurca (fork) el repositorio de FreeCodeCamp y clónalo en tu computador, e inicializa Git en el directorio donde lo clonaste. 
-2.  Dirígete a la sección de problemas (<span class="c8">issues) del repositorio oficial que están relacionados con la traducción al español. Si nadie está trabajando en alguno -o lleva más de 2 semanas sin reportar avance- puedes tomarlo y añadir un comentario como “Working on it”.
-3.  En tu bifurcación del repositorio, crea una rama con un nombre como “add/ES-translation-XXX” donde XXX es el nombre del archivo en el que vas a trabajar. &nbsp;Si piensas que no puedes continuar deja un comentario indicándolo para que otra persona pueda continuar donde quedaste. 
-4.  Cuando termines puedes notificar (<span class="c8">commit) los cambios, empujarlos (<span class="c8">push) a tu bifurcación y después hacer una solicitud de cambio (<span class="c8">pull request) al repositorio principal. En la descripción de tu solicitud de cambio incluye la frase “closes ###”, donde ### es el número del problema (<span class="c8">issue) en el que trabajaste. Esto permite cerrar ese problema automáticamente cuando tu cambio sea fusionado con el repositorio principal.
+1.  Bifurca (*fork*) el repositorio de FreeCodeCamp y clónalo en tu computador, e inicializa Git en el directorio donde lo clonaste. 
+2.  Dirígete a la sección de problemas (*issues*) del repositorio oficial que están relacionados con la traducción al español. Si nadie está trabajando en alguno -o lleva más de 2 semanas sin reportar avance- puedes tomarlo y añadir un comentario como “*Trabajando en este - Working on it*”.
+3.  En tu bifurcación del repositorio, crea una rama con un nombre como “add/ES-translation-XXX” donde XXX es el nombre del archivo en el que vas a trabajar.  Si piensas que no puedes continuar deja un comentario indicándolo para que otra persona pueda continuar donde quedaste. 
+4.  Cuando termines puedes notificar los cambios  (*commit*), empujarlos (*push*) a tu bifurcación y después hacer una solicitud de cambio (*pull request*) al repositorio principal. En la descripción de tu solicitud de cambio incluye la frase “*closes ###*”, donde ### es el número del problema (*issue*) en el que trabajaste. Esto permite cerrar ese problema automáticamente cuando tu cambio sea fusionado con el repositorio principal.
 
 Otros traductores podrán ver tus cambios y hacer comentarios, los cuales puedes adoptar, o utilizar para hacer correcciones y volver a notificar y empujar. 
 
@@ -28,7 +28,7 @@ Otra forma en la que puedes colaborar es revisando y haciendo comentarios en los
 
 # 3. Generalidades sobre la traducción
 
-Preferimos traducir con “tu” en lugar de “usted” y empleando términos ya usados en el español, dejando posibilidad de introducir nuevos términos aunque preferiblemente de acuerdo a los lineamientos del capítulo 2 de [https://mail.gnome.org/archives/gnome-es-list/2011-October/pdfm6xxph1jsZ.pdf]
+Preferimos traducir con “tu” en lugar de “usted” y empleando términos ya usados en el español, dejando posibilidad de introducir nuevos términos preferiblemente de acuerdo a los lineamientos del capítulo 2 de [https://mail.gnome.org/archives/gnome-es-list/2011-October/pdfm6xxph1jsZ.pdf]
 
 
 # 4. Glosario
